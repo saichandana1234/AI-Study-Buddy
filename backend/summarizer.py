@@ -39,3 +39,4 @@ class Summarizer:
         # TODO: Implement key point extraction
         points = [line.strip() for line in text.split('\n') if line.strip()]
         return points
+

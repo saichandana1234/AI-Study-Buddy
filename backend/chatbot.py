@@ -35,3 +35,35 @@ class ChatBot:
     def clear_history(self):
         """Clear conversation history"""
         self.conversation_history = []
+
+    def get_response(self, message):
+
+        message = message.strip().lower()
+
+        responses = {
+            "hi": "Hello! 👋 Welcome to AI Study Buddy. How can I help you today?",
+
+            "hello": "Hi! I'm your AI Study Buddy. Ask me anything about your studies.",
+
+            "how are you": "I'm doing great! I'm ready to help you learn.",
+
+            "what is python":
+                "Python is a high-level programming language used for web development, AI, data science, and automation.",
+
+            "what is artificial intelligence":
+                "Artificial Intelligence (AI) enables computers to perform tasks that normally require human intelligence.",
+
+            "what is machine learning":
+                "Machine Learning is a branch of AI that allows systems to learn from data without explicit programming.",
+
+            "what is flask":
+                "Flask is a lightweight Python web framework used to build web applications.",
+
+            "bye":
+                "Goodbye! Have a great day and happy learning! 😊"
+        }
+
+        return responses.get(
+            message,
+            "Sorry, I don't know the answer yet. Please ask another study-related question."
+        )

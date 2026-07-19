@@ -52,8 +52,15 @@
 
 <section id="profile">
     <h2>Student Profile</h2>
-    <p>Name: Student</p>
-</section> 
+
+    <input type="text" id="student-name" placeholder="Enter Name">
+    <input type="text" id="student-course" placeholder="Enter Course">
+    <input type="text" id="student-department" placeholder="Enter Department">
+
+    <button id="profile-btn">Update Profile</button>
+
+    <div id="profile-result"></div>
+</section>
         </div>
     </div>
 <script src="{{ url_for('static', filename='script.js') }}"></script>

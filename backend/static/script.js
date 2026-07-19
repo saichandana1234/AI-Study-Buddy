@@ -66,6 +66,7 @@ document.getElementById("quiz-btn").addEventListener("click", function() {
             <li>C. ${data.options[2]}</li>
             <li>D. ${data.options[3]}</li>
         </ul>
+        <p><strong>Answer:</strong> ${data.answer}</p>
     `;
 });
 });
@@ -85,4 +86,17 @@ document.getElementById("summarize-btn").addEventListener("click", function() {
             `<p>${data.summary}</p>`;
     })
     .catch(error => console.error(error));
+});
+document.getElementById("profile-btn").addEventListener("click", function () {
+
+    const name = document.getElementById("student-name").value;
+    const course = document.getElementById("student-course").value;
+    const department = document.getElementById("student-department").value;
+
+    document.getElementById("profile-result").innerHTML = `
+        <h3>Student Details</h3>
+        <p><strong>Name:</strong> ${name}</p>
+        <p><strong>Course:</strong> ${course}</p>
+        <p><strong>Department:</strong> ${department}</p>
+    `;
 });
